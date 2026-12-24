@@ -1,8 +1,8 @@
 {
   "name": "CookiesClient",
-  "version_number": "1.5.1",
+  "version_number": "1.5.2",
   "website_url": "https://discord.gg/7r7RBpybVK",
-  "description": "🍪 [v81] WORKS WITH VANILLA SERVERS! A Client-Side Quality-of-Life modpack with a few extra tweaks. 🍪",
+  "description": "🍪 [v81] WORKS WITH VANILLA SERVERS! A Client-Sided Quality-of-Life modpack with a few extra tweaks. 🍪",
   "dependencies": [
     "BepInEx-BepInExPack-5.4.2305",
     "TestAccount666-TestAccountCore-1.18.0",
@@ -66,9 +66,9 @@
     "Dev1A3-LobbyImprovements-1.1.5",
     "Dev1A3-LethalFixes-1.3.3",
     "DiFFoZ-DiFFoZTweaks-1.7.2",
-    "ChocolateCookies-CookiesSounds-2.2.2",
-    "ChocolateCookies-CookiesPresents-1.6.3",
+    "ChocolateCookies-CookiesSounds-2.2.4",
+    "ChocolateCookies-CookiesPresents-1.6.5",
     "AinaVT-LethalConfig-1.4.6",
-    "ChocolateCookies-CookiesScraps-1.3.5"
+    "ChocolateCookies-CookiesScraps-1.3.7"
   ]
 }

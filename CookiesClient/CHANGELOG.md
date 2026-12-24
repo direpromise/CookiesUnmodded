@@ -1,3 +1,7 @@
+# CookiesClient 1.5.2
+
+- Updated CookiesSounds, CookiesPresents and CookiesScraps to include the new descriptions and scrap icon. All settings stay the same.
+
 # CookiesClient 1.5.1
 
 - Restored the original modpack description for v81. No mod or config changes.
