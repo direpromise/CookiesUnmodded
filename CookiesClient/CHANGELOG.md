@@ -1,3 +1,7 @@
+# CookiesClient 1.5.1
+
+- Restored the original modpack description for v81. No mod or config changes.
+
 # CookiesClient 1.5.0
 
 - Updated for Lethal Company v81 with the 66 packages from the tested r2modman profile.

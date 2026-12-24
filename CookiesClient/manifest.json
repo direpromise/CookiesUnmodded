@@ -1,8 +1,8 @@
 {
   "name": "CookiesClient",
-  "version_number": "1.5.0",
+  "version_number": "1.5.1",
   "website_url": "https://discord.gg/7r7RBpybVK",
-  "description": "🍪 [v81] Vanilla-friendly client modpack with 66 packages. Includes CookiesSounds, CookiesPresents, CookiesScraps and the ScienceBird fix for public lobbies.",
+  "description": "🍪 [v81] WORKS WITH VANILLA SERVERS! A Client-Side Quality-of-Life modpack with a few extra tweaks. 🍪",
   "dependencies": [
     "BepInEx-BepInExPack-5.4.2305",
     "TestAccount666-TestAccountCore-1.18.0",
