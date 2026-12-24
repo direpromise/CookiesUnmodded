@@ -1,47 +1,77 @@
-name: Upload Prebuilt Zip (Client)
+name: CookiesClient on Thunderstore
 
 on:
   push:
+    branches: [master]
     paths:
       - 'CookiesClient/**'
+      - '.github/workflows/upload_client.yml'
+      - '.github/Package-CookiesClient.ps1'
+      - '.github/release-client.py'
   pull_request:
-    branches:
-      - main
+    branches: [master]
+    paths:
+      - 'CookiesClient/**'
+      - '.github/workflows/upload_client.yml'
+      - '.github/Package-CookiesClient.ps1'
+      - '.github/release-client.py'
   workflow_dispatch:
+    inputs:
+      publish_version:
+        description: "Exact version to publish from master (leave blank for validation only)"
+        type: string
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cookiesclient-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
-  handleClient:
+  package:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v3
-      - name: Create CookiesClient Zip
-        run: |
-          sudo apt-get install zip
-          cd CookiesClient
-          zip -r ../CookiesClient.zip icon.png manifest.json README.md BepInEx CHANGELOG.md
-      - id: pub
-        uses: ./
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          namespace: ChocolateCookies
-          name: CookiesClient
-          token: ${{ secrets.TS_KEY }}
-          description: |
-            🍪 A Client-Side Quality-of-Life modpack with a few extra tweaks.
-          version: v1.${{ github.run_number }}.0
-          community: lethal-company
-          repo: thunderstore.io
-          website: "https://creampies.wtf"
-          categories: |
-            clientside
-            furniture
-            tools
-            mods
-            modpacks
-            misc
-            audio
-            bepinex
-          # Check the correct format for dependencies in Thunderstore
-          deps: |
-            ChocolateCookies-CookiesClient-1.${{ github.run_number }}.0
-          file: ./CookiesClient.zip
-      - run: echo ${{ steps.pub.outputs.url }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verify release and package client configs
+        shell: pwsh
+        run: ./.github/Package-CookiesClient.ps1
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: cookiesclient-package
+          path: dist/ChocolateCookies-CookiesClient-*.zip
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 14
+      - name: Check master version increase or explicit release
+        id: version
+        env:
+          BEFORE: ${{ github.event.before }}
+          PUBLISH_VERSION: ${{ inputs.publish_version }}
+        run: python3 .github/release-client.py
+      - name: Install Thunderstore CLI
+        if: steps.version.outputs.publish == 'true'
+        run: dotnet tool install --tool-path "$RUNNER_TEMP/tcli" tcli --version 0.2.4
+      - name: Publish the verified ZIP
+        if: github.ref == 'refs/heads/master' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && steps.version.outputs.publish == 'true'
+        env:
+          TCLI_AUTH_TOKEN: ${{ secrets.TS_KEY }}
+        run: |
+          set -euo pipefail
+          if [[ -z "${TCLI_AUTH_TOKEN:-}" ]]; then
+            echo "::error::Set TS_KEY in the repository's Actions secrets and rerun this job."
+            exit 1
+          fi
+          export DOTNET_ROLL_FORWARD=Major
+          "$RUNNER_TEMP/tcli/tcli" publish --config-path dist/thunderstore.toml \
+            --file dist/ChocolateCookies-CookiesClient-*.zip --repository https://thunderstore.io
+          package="$(jq -r .name CookiesClient/manifest.json)"
+          version="$(jq -r .version_number CookiesClient/manifest.json)"
+          echo "### Thunderstore accepted $package $version" >> "$GITHUB_STEP_SUMMARY"
+          echo "[Open package](https://thunderstore.io/c/lethal-company/p/ChocolateCookies/$package/)" >> "$GITHUB_STEP_SUMMARY"

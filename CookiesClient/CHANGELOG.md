@@ -1,3 +1,11 @@
+# CookiesClient 1.5.0
+
+- Updated for Lethal Company v81 with the 66 packages from the tested r2modman profile.
+- Added CookiesScraps 1.3.5 and updated CookiesSounds to 2.2.2 and CookiesPresents to 1.6.3.
+- Enabled ScienceBird Tweaks' client-side mode for public lobbies.
+- Included the profile's cruiser, terminal, badge, item and voice icon settings. LethalConfig starts hidden.
+- Removed obsolete v64 configs and keybinds. Use a fresh profile when upgrading to avoid carrying over old dependencies.
+
 # CookiesClient 1.4.1
 
 - Updated to v64
