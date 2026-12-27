@@ -1,3 +1,7 @@
+# CookiesClient 1.5.3
+
+- Updated CookiesSounds to 2.2.7, CookiesPresents to 1.6.10 and CookiesScraps to 1.3.14. All settings stay the same.
+
 # CookiesClient 1.5.2
 
 - Updated CookiesSounds, CookiesPresents and CookiesScraps to include the new descriptions and scrap icon. All settings stay the same.
