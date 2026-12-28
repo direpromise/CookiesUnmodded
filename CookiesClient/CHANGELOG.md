@@ -1,3 +1,7 @@
+# CookiesClient 1.5.5
+
+- Updated CookiesSounds to 2.2.9, CookiesPresents to 1.6.12 and CookiesScraps to 1.3.17. All other mods and pack settings stay the same.
+
 # CookiesClient 1.5.4
 
 - Updated CookiesSounds to 2.2.8, CookiesPresents to 1.6.11 and CookiesScraps to 1.3.16. All settings stay the same.
