@@ -8,20 +8,23 @@ This pack is for playing with friends who run vanilla Lethal Company. You can jo
 ## 🎁 What's in the pack?
 
 - 🍪 [CookiesSounds](https://thunderstore.io/c/lethal-company/p/ChocolateCookies/CookiesSounds/), [CookiesPresents](https://thunderstore.io/c/lethal-company/p/ChocolateCookies/CookiesPresents/) and [CookiesScraps](https://thunderstore.io/c/lethal-company/p/ChocolateCookies/CookiesScraps/) for new sounds, gift boxes and scrap variants.
+- 🍕 Grab a Pizza Sign, light up a pumpkin or explore the factory with an ice cream cone! **Scoop** and **Jack** come in regular and Pro versions. 🔦
 - 🔎 GoodItemScan, Universal Radar and SellTracker to keep an eye on your haul.
 - 🚀 Faster startup, smoother scrolling and fixes for the terminal, ship and cruiser.
 
-Your crew needs the matching Cookies mods to see and hear the same variants. Golden item bonuses and sellable statues depend on the host's mods and settings.
+Match your Cookies mod versions and settings with friends to see and hear the same variants. Golden item bonuses and sellable statues depend on the host's mods and settings.
 
 ## 🛠️ Getting started
 
-1. Create a fresh **Lethal Company** profile in r2modman or the Thunderstore Mod Manager. This keeps old mods and settings from carrying over.
-2. Install **CookiesClient** with its dependencies and launch with **Start modded**.
-3. Pick **Join a crew**. The v81 profile reached two different public ships in two attempts.
+1. Create a fresh **Lethal Company** profile in Gale, r2modman or the Thunderstore Mod Manager.
+2. Install **CookiesClient** with its dependencies and launch the game modded.
+3. Pick **Join a crew** to play, or open **LethalConfig** to tweak your mods first!
 
 **Trouble joining?** In the mod manager's config editor, open `ScienceBird.ScienceBirdTweaks.cfg`. Under **Z. Technical**, keep **Client-side Mode** set to **true**, then restart the game. ScienceBird marks this mode experimental. Older configs may have a second switch under **Clientside** that no longer controls it.
 
-**Want the in-game settings menu?** Open `ainavt.lc.lethalconfig.cfg`, set **Hide Lethal Config** to **false** and restart.
+**Want a sneak peek?** The **LethalConfig** menu is visible by default in **1.5.6**. Go to **CookiesScraps → Open settings → Open gallery** to check out the new designs. 🍦
+
+If an older profile still hides the menu, set **Hide Lethal Config** to **false** in `ainavt.lc.lethalconfig.cfg` and restart.
 
 ## 🍪 More of my modpacks
 

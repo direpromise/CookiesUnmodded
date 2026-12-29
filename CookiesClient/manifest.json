@@ -1,6 +1,6 @@
 {
   "name": "CookiesClient",
-  "version_number": "1.5.5",
+  "version_number": "1.5.6",
   "website_url": "https://discord.gg/7r7RBpybVK",
   "description": "🍪 [v81] WORKS WITH VANILLA SERVERS! A Client-Sided Quality-of-Life modpack with a few extra tweaks. 🍪",
   "dependencies": [
@@ -69,6 +69,6 @@
     "ChocolateCookies-CookiesSounds-2.2.9",
     "ChocolateCookies-CookiesPresents-1.6.12",
     "AinaVT-LethalConfig-1.4.6",
-    "ChocolateCookies-CookiesScraps-1.3.17"
+    "ChocolateCookies-CookiesScraps-1.3.18"
   ]
 }
