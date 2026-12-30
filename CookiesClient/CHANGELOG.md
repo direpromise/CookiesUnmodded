@@ -1,3 +1,8 @@
+# CookiesClient 1.5.7
+
+- 🗿 Updated CookiesScraps to **1.3.19** so your scanner shows the host's price for fresh Midas trophies instead of **$0**. You and the host both need the update and **Sync statues on join** enabled.
+- All other mods and pack settings stay the same.
+
 # CookiesClient 1.5.6
 
 - 🍕 Updated CookiesScraps to **1.3.18** for the Pizza Sign and the new Scoop, Scoop Pro, Jack & Jack Pro flashlights.

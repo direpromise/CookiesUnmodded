@@ -14,6 +14,8 @@ This pack is for playing with friends who run vanilla Lethal Company. You can jo
 
 Match your Cookies mod versions and settings with friends to see and hear the same variants. Golden item bonuses and sellable statues depend on the host's mods and settings.
 
+🗿 **Seeing $0 on a fresh Midas trophy?** Make sure you and the host both have **CookiesScraps 1.3.19** or newer and leave **Golden signs → Sync statues on join** enabled. The Company pays the host's price either way!
+
 ## 🛠️ Getting started
 
 1. Create a fresh **Lethal Company** profile in Gale, r2modman or the Thunderstore Mod Manager.
@@ -22,7 +24,7 @@ Match your Cookies mod versions and settings with friends to see and hear the sa
 
 **Trouble joining?** In the mod manager's config editor, open `ScienceBird.ScienceBirdTweaks.cfg`. Under **Z. Technical**, keep **Client-side Mode** set to **true**, then restart the game. ScienceBird marks this mode experimental. Older configs may have a second switch under **Clientside** that no longer controls it.
 
-**Want a sneak peek?** The **LethalConfig** menu is visible by default in **1.5.6**. Go to **CookiesScraps → Open settings → Open gallery** to check out the new designs. 🍦
+**Want a sneak peek?** The **LethalConfig** menu is visible by default in **1.5.7**. Go to **CookiesScraps → Open settings → Open gallery** to check out the new designs. 🍦
 
 If an older profile still hides the menu, set **Hide Lethal Config** to **false** in `ainavt.lc.lethalconfig.cfg` and restart.
 
